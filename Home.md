@@ -10,7 +10,7 @@ You can also add, edit and delete restaurants using telegram bot @AleSerafiniBot
 
 ## Documentation 
 
-Check [I'm hungry wiki](https://github.com/AlessandroSerafini/I-m-hungry/wiki)
+Check sidebar pages to get documented about this project
 
 ## Dependencies
 
