@@ -39,3 +39,9 @@ application/json
   }
 ]
 ```
+
+**Code 503**: Error
+
+```
+"Bad response"
+```
