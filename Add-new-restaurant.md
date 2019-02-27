@@ -6,11 +6,12 @@ Create new restaurant instance
 
 ## Parameters
 
-* **restaurantId**
-  * **In**: path
-  * **Type**: string
-  * **Description**: Restaurant firebase id
+* **restaurant**
+  * **In**: body
+  * **Type**: object
+  * **Description**: Restaurant object
   * **Required**: true
+  * **Example**: ``` { "name": "Kimiama", "city": "Riccione", "food": "Sushi" } ```
 
 ## Authentication
 
@@ -26,12 +27,12 @@ application/json
 **Code 200**: Success
 
 ```
-{
-  "id": "-LZPS8Y6xFR6Dr-boYyk",
-  "city": "Riccione",
-  "food": "Sushi",
-  "name": "Kimiama"
-}
+[
+  {
+    "success": true,
+    "message": "Operation complete succesfully"
+  }
+]
 ```
 
 **Code 400**: Error
@@ -43,4 +44,10 @@ application/json
     "message": "Bad response"
   }
 ]
+```
+
+**Code 401**: Unauthorized
+
+```
+"Unauthorized"
 ```
