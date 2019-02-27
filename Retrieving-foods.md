@@ -16,17 +16,21 @@ application/json
 
 **Code 200**: Success
 
-`[
+```
+[
   {
     "name": "Sushi"
   }
-]`
+]
+```
 
 **Code 400**: Error
 
-`[
+```
+[
   {
     "success": false,
     "message": "Bad response"
   }
-]`
+]
+```
