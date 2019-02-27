@@ -1,8 +1,8 @@
-# `GET /restaurants/:restaurantId`
+# `PUT /addRestaurant`
 
 ## Description
 
-Fetch restaurant details instance stored in Firebase realtime database
+Create new restaurant instance
 
 ## Parameters
 
@@ -11,6 +11,11 @@ Fetch restaurant details instance stored in Firebase realtime database
   * **Type**: string
   * **Description**: Restaurant firebase id
   * **Required**: true
+
+## Authentication
+
+* **Authorization**
+  * **type**: APIKeyHeader (apiKey)
 
 ## Response content type
 
