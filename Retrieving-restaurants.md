@@ -18,6 +18,10 @@ Fetch restaurants instances
   * **Description**: Filters restaurants list by name. The specified name will be searched inside the restaurant name
   * **Required**: false
 
+## Authentication
+
+Unnecessary
+
 ## Response content type
 
 application/json
