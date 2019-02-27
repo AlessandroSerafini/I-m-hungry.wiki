@@ -8,6 +8,10 @@ Fetch foods instances
 
 No parameters
 
+## Authentication
+
+Unnecessary
+
 ## Response content type
 
 application/json
