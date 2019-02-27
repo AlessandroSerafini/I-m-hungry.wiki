@@ -6,7 +6,7 @@ This project is developed by Alessandro Serafini for the final exam of the cours
 
 [Find the best restaurants](https://github.com/AlessandroSerafini/I-m-hungry/wiki/Retrieving-restaurants) uploaded by users, based on criteria such as name and kind of food. You can consult data sheets and customer ratings about your favorite restaurant.
 
-You can also [add](https://github.com/AlessandroSerafini/I-m-hungry/wiki/Add-new-restaurant), [edit](https://github.com/AlessandroSerafini/I-m-hungry/wiki/Update-existing-restaurant) and [delete](https://github.com/AlessandroSerafini/I-m-hungry/wiki/Delete-an-existing-restaurant) restaurants using telegram bot @AleSerafiniBot to keep the community alive!
+You can also [add](https://github.com/AlessandroSerafini/I-m-hungry/wiki/Add-new-restaurant), [update](https://github.com/AlessandroSerafini/I-m-hungry/wiki/Update-existing-restaurant) and [delete](https://github.com/AlessandroSerafini/I-m-hungry/wiki/Delete-an-existing-restaurant) restaurants using telegram bot @AleSerafiniBot to keep the community alive!
 
 ## Documentation 
 
