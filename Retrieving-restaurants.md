@@ -11,12 +11,14 @@ Fetch restaurants instances
   * **Type**: string
   * **Description**: Filters restaurants list by kind of food
   * **Required**: false
+  * **Example**: ``` Sushi ```
 
 * **name**
   * **In**: query
   * **Type**: string
   * **Description**: Filters restaurants list by name. The specified name will be searched inside the restaurant name
   * **Required**: false
+  * **Example**: ``` Kimiama ```
 
 ## Authentication
 
