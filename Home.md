@@ -1,6 +1,6 @@
 # I'm hungry
 
-This project is developed by Alessandro Serafini for the final exam of the course of PIATTAFORME DIGITALI PER LA GESTIONE DEL TERRITORIO - A.A. 2018/2019
+This project is developed by Alessandro Serafini for the final exam of the course of PIATTAFORME DIGITALI PER LA GESTIONE DEL TERRITORIO - A.A. 2018/2019.
 
 ## About 
 
@@ -10,12 +10,12 @@ You can also [add](https://github.com/AlessandroSerafini/I-m-hungry/wiki/Add-new
 
 ## Documentation 
 
-Check sidebar pages to get documented about this project
+View the [online documentation](https://i-am-hungry.glitch.me/api-docs) or check sidebar pages to get documented about this project.
 
 ## Dependencies
 
-In order to use the dependencies specified and include within the package.json file, you must run the `npm install` command
+In order to use the dependencies specified and include within the package.json file, you must run the `npm install` command.
 
 ## Demo
 
-You can find an online version [here](https://i-am-hungry.glitch.me)
+You can find an online version [here](https://i-am-hungry.glitch.me).
