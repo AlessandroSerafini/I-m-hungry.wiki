@@ -11,7 +11,7 @@ Fetch restaurant details instance stored in Firebase realtime database
   * **Type**: string
   * **Description**: Restaurant firebase id
   * **Required**: true
-  * **Example**: ``` -LZkB7DdGry7-6IEdYSC ```
+  * **Example**: ``` -Lf08RT9xUfEWLF9Z7IU ```
 
 ## Authentication
 
