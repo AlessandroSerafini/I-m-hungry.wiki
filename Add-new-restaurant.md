@@ -27,12 +27,10 @@ application/json
 **Code 200**: Success
 
 ```
-[
-  {
-    "success": true,
-    "message": "Operation complete succesfully"
-  }
-]
+{
+  "success": true,
+  "message": "Operation complete succesfully"
+}
 ```
 
 **Code 400**: Error
