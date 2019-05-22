@@ -38,12 +38,10 @@ application/json
 **Code 400**: Error
 
 ```
-[
-  {
-    "success": false,
-    "message": "Bad response"
-  }
-]
+{
+  "success": false,
+  "message": "Bad response"
+}
 ```
 
 **Code 401**: Unauthorized
